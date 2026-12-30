@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MORNING PRESS 유기농 레몬진저 데일리 샷 | 가상 브랜드 런칭 패키지</title>
+  <meta name="description" content="가상 브랜드 모닝프레스의 상품 상세페이지, 브랜드 가이드, SNS 광고 소재 4종을 한 페이지에 담은 웹디자인·퍼블리싱 포트폴리오입니다.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MORNING PRESS | 가상 브랜드 런칭 패키지">
+  <meta property="og:description" content="상품 상세페이지, 브랜드 가이드, SNS 광고 소재 4종">
+
+  <!-- 파비콘 -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23F4D35E'/%3E%3Cpath d='M8 23V9l8 9 8-9v14' fill='none' stroke='%23245220' stroke-width='3.5'/%3E%3C/svg%3E">
+
+  <!-- 웹폰트 -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@700&display=swap">
+
+  <!-- 내가 만든 CSS와 JS -->
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <!-- 본문 바로가기 -->
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <!--
+       [공통] 포트폴리오 뷰어 바 (화면 맨 위 고정)
+       -->
+  <div class="portfolio-bar">
+    <p class="portfolio-bar-label">가상 브랜드 모닝프레스 런칭 패키지</p>
+    <div class="portfolio-tabs" role="tablist" aria-label="포트폴리오 화면 선택">
+      <button type="button" class="portfolio-tab" role="tab" id="tab-product" aria-controls="panel-product" aria-selected="true">상품 상세</button>
+      <button type="button" class="portfolio-tab" role="tab" id="tab-bi" aria-controls="panel-bi" aria-selected="false" tabindex="-1">브랜드 가이드</button>
+      <button type="button" class="portfolio-tab" role="tab" id="tab-ads" aria-controls="panel-ads" aria-selected="false" tabindex="-1">SNS 광고</button>
+    </div>
+  </div>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ##################################################
+         [탭 1] 자사몰 상품 상세 화면
+         ################################################## -->
+    <div class="panel" id="panel-product" role="tabpanel" aria-labelledby="tab-product">
+
+      <!-- 1-1. 띠배너 -->
+      <p class="top-banner">30,000원부터 무료배송, 평일 오후 2시까지 주문하면 당일 출고</p>
+
+      <!-- 1-1. 쇼핑몰 헤더 -->
+      <header class="shop-header">
+        <div class="shop-header-inner container">
+          <a class="wordmark" href="#panel-product" aria-label="MORNING PRESS 홈">MORNING PRESS</a>
+          <nav class="shop-nav" aria-label="쇼핑몰 메뉴">
+            <ul>
+              <li><a href="#sec-story">상품 이야기</a></li>
+              <li><a href="#purchase">구매하기</a></li>
+              <li><a href="#sec-recipe">레시피</a></li>
+              <li><a href="#sec-faq">자주 묻는 질문</a></li>
+            </ul>
+          </nav>
+          <button type="button" class="cart-button" id="cart-button">
+            장바구니
+            <span class="cart-badge"><span id="cart-count">0</span><span class="sr-only">개 담김</span></span>
+          </button>
+        </div>
+      </header>
+
+      <!-- 1-1. 브레드크럼(현재 위치) -->
+      <nav class="breadcrumb container" aria-label="현재 위치">
+        <ol>
+          <li>홈</li>
+          <li>데일리 샷</li>
+          <li aria-current="page">유기농 레몬진저 데일리 샷 (14포)</li>
+        </ol>
+      </nav>
+
+      <!--
+           1-2. 상품 구매 영역: 왼쪽 갤러리 + 오른쪽 구매 박스
+           -->
+      <section class="purchase container" id="purchase" aria-label="상품 구매">
+
+        <!-- 갤러리 -->
+        <div class="gallery">
+          <div class="photo ratio-1x1">
+            <img id="gallery-main" src="images/product-hero-1.jpg" alt="버터 옐로우색 종이 상자와 액상 스틱 세 개, 반으로 자른 레몬과 생강이 놓인 대표 사진" width="1200" height="1200">
+          </div>
+          <ul class="gallery-thumbs">
+            <li>
+              <button type="button" class="thumb is-active" aria-pressed="true"
+                data-src="images/product-hero-1.jpg"
+                data-alt="버터 옐로우색 종이 상자와 액상 스틱 세 개, 반으로 자른 레몬과 생강이 놓인 대표 사진">
+                <span class="photo ratio-1x1"><img src="images/product-hero-1.jpg" alt="" width="1200" height="1200"></span>
+                <span class="thumb-name">패키지&amp;스틱</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="thumb" aria-pressed="false"
+                data-src="images/product-hero-2.jpg"
+                data-alt="얼음과 탄산 기포가 가득한 유리잔에 담긴 레몬진저 스파클링과 옆에 놓인 스틱 한 포">
+                <span class="photo ratio-1x1"><img src="images/product-hero-2.jpg" alt="" width="1200" height="1200"></span>
+                <span class="thumb-name">스파클링 연출</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="thumb" aria-pressed="false"
+                data-src="images/product-hero-3.jpg"
+                data-alt="물방울이 맺힌 레몬 단면과 생강 뿌리를 위에서 내려다본 원물 사진">
+                <span class="photo ratio-1x1"><img src="images/product-hero-3.jpg" alt="" width="1200" height="900"></span>
+                <span class="thumb-name">유기농 원물</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="thumb" aria-pressed="false"
+                data-src="images/product-hero-4.jpg"
+                data-alt="물이 담긴 유리컵 위에서 손으로 스틱 윗부분을 뜯는 모습">
+                <span class="photo ratio-1x1"><img src="images/product-hero-4.jpg" alt="" width="1200" height="900"></span>
+                <span class="thumb-name">이지컷 스틱</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+
+        <!-- 구매 박스 -->
+        <div class="buy-box">
+          <h1 class="product-name">모닝프레스 유기농 레몬진저 데일리 샷 <span class="no-break">(20g × 14포)</span></h1>
+          <p class="product-desc">스페인산 유기농 레몬 65%와 국내산 유기농 생강 35%를 물 없이 짜서 한 포씩 담았습니다.</p>
+          <ul class="tag-list">
+            <li class="tag">유기농 원물 100%</li>
+            <li class="tag">NFC 착즙</li>
+            <li class="tag">설탕·정제수 무첨가</li>
+          </ul>
+
+          <!-- 가격 -->
+          <p class="price-line">
+            <span class="price-rate"><span class="sr-only">할인율 </span>17%</span>
+            <strong class="price-sale"><span class="sr-only">판매가 </span>19,800원</strong>
+            <del class="price-origin"><span class="sr-only">정가 </span>24,000원</del>
+            <span class="price-note">1박스 기준</span>
+          </p>
+
+          <!-- 배송 · 용량 · 보관 -->
+          <dl class="info-list">
+            <div><dt>배송정보</dt><dd>냉장 택배배송 3,000원 (30,000원 이상 무료배송)</dd></div>
+            <div><dt>용량/구성</dt><dd>1박스 280g (20g × 14포, 이지컷 개별 포장)</dd></div>
+            <div><dt>보관방법</dt><dd>밀봉 포장 · 0~10°C 냉장 보관 (신선 유지)</dd></div>
+          </dl>
+
+          <!-- 구성 선택 -->
+          <fieldset class="option-group" id="purchase-options">
+            <legend>구성 선택</legend>
+
+            <label class="option-card">
+              <input type="radio" name="set" value="1" data-price="19800" data-name="[2주 체험] 1박스 (14포)">
+              <span class="option-text">
+                <span class="option-name">[2주 체험] 1박스 (14포)</span>
+                <span class="option-sub">1포당 1,414원</span>
+              </span>
+              <span class="option-price">19,800원</span>
+            </label>
+
+            <label class="option-card">
+              <input type="radio" name="set" value="2" data-price="36000" data-name="[BEST · 4주 루틴] 2박스 세트 (28포)" checked>
+              <span class="option-text">
+                <span class="option-name">[BEST · 4주 루틴] 2박스 세트 (28포)</span>
+                <span class="option-sub">1포당 1,285원, 25% 할인, 무료배송</span>
+              </span>
+              <span class="option-price">36,000원</span>
+            </label>
+
+            <label class="option-card">
+              <input type="radio" name="set" value="4" data-price="67200" data-name="[온가족 8주] 4박스 세트 (56포)">
+              <span class="option-text">
+                <span class="option-name">[온가족 8주] 4박스 세트 (56포)</span>
+                <span class="option-sub">1포당 1,200원, 30% 할인, 무료배송</span>
+              </span>
+              <span class="option-price">67,200원</span>
+            </label>
+          </fieldset>
+
+          <!-- 수량 조절 -->
+          <div class="quantity-row">
+            <span class="quantity-title">수량</span>
+            <div class="quantity">
+              <button type="button" id="qty-minus" aria-label="수량 1개 줄이기">−</button>
+              <input type="text" id="qty-value" value="1" readonly aria-label="수량">
+              <button type="button" id="qty-plus" aria-label="수량 1개 늘리기">+</button>
+            </div>
+          </div>
+
+          <!-- 금액 요약 -->
+          <div class="total-box" aria-live="polite">
+            <p class="total-row"><span>선택 상품금액</span><span id="sum-product">36,000원</span></p>
+            <p class="total-row"><span>배송비</span><span id="sum-shipping">0원</span></p>
+            <p class="total-row total-final"><span>총 결제예정금액</span><strong id="sum-total">36,000원</strong></p>
+            <p class="shipping-message" id="shipping-message">무료배송 혜택이 적용되었습니다</p>
+          </div>
+
+          <!-- 구매 버튼 -->
+          <div class="buy-buttons">
+            <button type="button" class="button button-line" id="add-cart">장바구니 담기</button>
+            <button type="button" class="button button-green js-buy-now">바로 구매하기</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1-3. 상세페이지 안쪽 메뉴 -->
+      <nav class="detail-nav" aria-label="상세페이지 바로가기">
+        <ul class="container">
+          <li><a href="#sec-story">상품 이야기</a></li>
+          <li><a href="#sec-recipe">레시피</a></li>
+          <li><a href="#sec-spec">영양정보</a></li>
+          <li><a href="#sec-faq">문의와 배송</a></li>
+        </ul>
+      </nav>
+
+      <!--
+           1-4. 세로형 상세페이지 본문
+           -->
+
+      <!-- 섹션 A. 공감 인트로 -->
+      <section class="detail-section bg-ivory" id="sec-story" aria-labelledby="story-title">
+        <div class="detail-inner story">
+          <div>
+            <h2 class="detail-title" id="story-title">레몬 한 잔 마시려고 착즙기까지 씻어야 했다면</h2>
+            <p class="detail-text">베이킹소다로 껍질을 닦고, 짜고, 설거지까지 하면 아침이 다 갑니다. 쓰고 남은 생강은 냉장고에서 말라 가고요. 그 일을 20g 한 포로 줄였습니다.</p>
+          </div>
+          <dl class="line-list">
+            <div><dt>아침에</dt><dd>차가운 커피 대신 물에 타서 한 잔</dd></div>
+            <div><dt>점심 먹고</dt><dd>탄산음료가 당길 때 탄산수에 한 포</dd></div>
+            <div><dt>나가기 전</dt><dd>사무실 냉장고에 두고 한 포씩 챙기기</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- 섹션 B. 원재료 -->
+      <section class="ingredient" aria-labelledby="point1-title">
+        <img class="wide-photo" src="images/product-hero-3.jpg" alt="물방울이 맺힌 레몬 단면과 생강 뿌리를 위에서 내려다본 원물 사진" width="1720" height="1290" loading="lazy">
+        <div class="detail-inner ingredient-text">
+          <h2 class="detail-title" id="point1-title">레몬과 생강 말고는 넣은 게 없습니다</h2>
+          <div>
+            <p class="detail-text">유기농 원물을 열 없이 눌러 짰습니다. 농축했다가 물로 되돌리지 않는 NFC(Not From Concentrate) 방식이라 레몬의 신맛과 생강 향이 그대로 남아 있습니다.</p>
+            <p class="without"><strong>넣지 않은 것</strong> 정제수, 설탕, 당시럽, 합성향료, 착색료, 보존료</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 섹션 C. 배합 비율 -->
+      <section class="blend" aria-labelledby="point2-title">
+        <div class="detail-inner">
+          <h2 class="detail-title" id="point2-title">레몬 65, 생강 35</h2>
+          <p class="detail-text">레몬만 짜면 빈속에 시고, 생강이 많으면 매워서 손이 안 갑니다. 첫맛은 상큼하고 끝에 은근한 열감이 남는 비율로 맞췄습니다.</p>
+        </div>
+        <div class="ratio-bar">
+          <p class="ratio-lemon"><strong>65%</strong><span>스페인산 유기농 레몬</span></p>
+          <p class="ratio-ginger"><strong>35%</strong><span>국내산 유기농 생강</span></p>
+        </div>
+      </section>
+
+      <!-- 섹션 D. 스틱 -->
+      <section class="detail-section" aria-labelledby="point3-title">
+        <div class="container stick">
+          <img src="images/product-hero-4.jpg" alt="물이 담긴 유리컵 위에서 손으로 스틱 윗부분을 뜯는 모습" width="1720" height="1290" loading="lazy">
+          <div>
+            <h2 class="detail-title" id="point3-title">가위 없이 손으로 뜯습니다</h2>
+            <dl class="line-list">
+              <div><dt>이지컷</dt><dd>절취선을 따라 뜯어 컵에 바로 따릅니다.</dd></div>
+              <div><dt>1포 20g</dt><dd>물이나 탄산수 150~200ml 한 잔에 맞는 양입니다.</dd></div>
+              <div><dt>포장</dt><dd>빛과 공기를 막는 파우치에 담고, 상자에는 플라스틱 트레이를 넣지 않았습니다.</dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- 섹션 E. 레시피 3종 탭 -->
+      <section class="detail-section bg-sage" id="sec-recipe" aria-labelledby="recipe-title">
+        <div class="detail-inner">
+          <h2 class="detail-title" id="recipe-title">마시는 법 두 가지, 뿌리는 법 하나</h2>
+
+          <div class="recipe-tabs" role="tablist" aria-label="레시피 선택">
+            <button type="button" class="recipe-tab" role="tab" id="recipe-tab-1" aria-controls="recipe-1" aria-selected="true">아이스 레몬진저 스파클링</button>
+            <button type="button" class="recipe-tab" role="tab" id="recipe-tab-2" aria-controls="recipe-2" aria-selected="false" tabindex="-1">모닝 웜 진저 티</button>
+            <button type="button" class="recipe-tab" role="tab" id="recipe-tab-3" aria-controls="recipe-3" aria-selected="false" tabindex="-1">프레시 시트러스 드레싱</button>
+          </div>
+
+          <div class="recipe-panel" id="recipe-1" role="tabpanel" aria-labelledby="recipe-tab-1">
+            <div class="photo ratio-4x3">
+              <img src="images/product-hero-2.jpg" alt="얼음과 탄산 기포가 가득한 유리잔에 담긴 레몬진저 스파클링" width="1200" height="1200" loading="lazy">
+            </div>
+            <div class="recipe-text">
+              <h3>아이스 레몬진저 스파클링</h3>
+              <h4>준비물</h4>
+              <p>모닝프레스 1포, 탄산수 180ml, 얼음</p>
+              <h4>만드는 법</h4>
+              <p>얼음을 채운 잔에 탄산수 180ml를 붓고 모닝프레스 1포를 넣어 저어 주세요. 단맛이 없어서 식사 뒤에 마시기 좋습니다.</p>
+            </div>
+          </div>
+
+          <div class="recipe-panel" id="recipe-2" role="tabpanel" aria-labelledby="recipe-tab-2" hidden>
+            <div class="photo ratio-4x3">
+              <img src="images/recipe-warm-tea.jpg" alt="김이 오르는 유리 머그의 레몬 생강차와 꿀 스푼, 받침에 놓인 레몬 조각" width="1200" height="900" loading="lazy">
+            </div>
+            <div class="recipe-text">
+              <h3>모닝 웜 진저 티</h3>
+              <h4>준비물</h4>
+              <p>모닝프레스 1포, 따뜻한 물 150ml, 꿀 반 스푼(선택)</p>
+              <h4>만드는 법</h4>
+              <p>50~60°C 물 150ml에 모닝프레스 1포를 타 주세요. 매운맛이 세게 느껴지면 꿀을 반 스푼 넣습니다.</p>
+            </div>
+          </div>
+
+          <div class="recipe-panel" id="recipe-3" role="tabpanel" aria-labelledby="recipe-tab-3" hidden>
+            <div class="photo ratio-4x3">
+              <img src="images/recipe-salad.jpg" alt="루콜라와 아보카도, 방울토마토 샐러드 위에 노란 드레싱을 붓는 모습" width="1200" height="900" loading="lazy">
+            </div>
+            <div class="recipe-text">
+              <h3>프레시 시트러스 드레싱</h3>
+              <h4>준비물</h4>
+              <p>모닝프레스 1포, 엑스트라버진 올리브오일 2큰술, 소금과 통후추 약간</p>
+              <h4>만드는 법</h4>
+              <p>올리브오일 2큰술에 모닝프레스 1포, 소금과 통후추를 조금 넣고 섞어 주세요. 잎채소 샐러드나 구운 생선에 두르면 됩니다.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 섹션 F. 영양정보 · 상품정보 제공고시 -->
+      <section class="detail-section" id="sec-spec" aria-labelledby="spec-title">
+        <div class="detail-inner">
+          <h2 class="detail-title" id="spec-title">영양정보와 상품정보</h2>
+
+          <div class="table-scroll" tabindex="0" role="region" aria-label="영양정보 표">
+            <table class="spec-table nutrition-table">
+              <caption>영양정보 <span>총 내용량 280g (20g × 14포) / 1포(20g)당 8kcal</span></caption>
+              <colgroup>
+                <col class="col-name"><col class="col-value"><col class="col-value">
+              </colgroup>
+              <thead>
+                <tr><th scope="col">영양성분</th><th scope="col">1포(20g)당 함량</th><th scope="col">1일 영양성분 기준치 비율</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">나트륨</th><td>0mg</td><td>0%</td></tr>
+                <tr><th scope="row">탄수화물</th><td>2g</td><td>1%</td></tr>
+                <tr><th scope="row">당류</th><td>0.5g <span class="no-break">(원물 유래 당)</span></td><td>1% 미만</td></tr>
+                <tr><th scope="row">지방</th><td>0g</td><td>0%</td></tr>
+                <tr><th scope="row">트랜스지방</th><td>0g</td><td><span aria-hidden="true">-</span><span class="sr-only">기준치 없음</span></td></tr>
+                <tr><th scope="row">포화지방</th><td>0g</td><td>0%</td></tr>
+                <tr><th scope="row">콜레스테롤</th><td>0mg</td><td>0%</td></tr>
+                <tr><th scope="row">단백질</th><td>0g</td><td>0%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-note">1일 영양성분 기준치에 대한 비율(%)은 2,000kcal 기준이므로 개인의 필요 열량에 따라 다를 수 있습니다. 가상 상품이라 수치는 예시입니다.</p>
+
+          <div class="table-scroll" tabindex="0" role="region" aria-label="상품정보 제공고시 표">
+            <table class="spec-table notice-table">
+              <caption>상품정보 제공고시</caption>
+              <colgroup>
+                <col class="col-label"><col>
+              </colgroup>
+              <thead>
+                <tr><th scope="col">항목</th><th scope="col">내용</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">제품명</th><td>모닝프레스 유기농 레몬진저 데일리 샷</td></tr>
+                <tr><th scope="row">식품의 유형</th><td>과·채주스</td></tr>
+                <tr><th scope="row">원재료명 및 함량</th><td>유기농 레몬착즙액 65%(스페인산), 유기농 생강착즙액 35%(국산)</td></tr>
+                <tr><th scope="row">내용량</th><td>280g (20g × 14포)</td></tr>
+                <tr><th scope="row">보관방법</th><td>밀봉 상태로 0~10°C 냉장 보관 (개봉 후 즉시 섭취)</td></tr>
+                <tr><th scope="row">포장재질(내면)</th><td>폴리에틸렌(PE)</td></tr>
+                <tr><th scope="row">제조원 및 판매원</th><td>본 페이지는 포트폴리오용 가상 브랜드 작업물로 실제 판매 상품이 아닙니다.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 섹션 G. FAQ 아코디언 + 배송 안내 -->
+      <section class="detail-section faq-section" id="sec-faq" aria-labelledby="faq-title">
+        <div class="detail-inner faq-layout">
+          <h2 class="detail-title" id="faq-title">자주 묻는 질문</h2>
+
+          <div>
+            <div class="faq-list">
+              <div class="faq-item">
+                <h3><button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-answer-1">아침 공복에 원액 그대로 마셔도 되나요?</button></h3>
+                <p class="faq-answer" id="faq-answer-1" hidden>유기농 레몬과 생강 원액 100% 제품으로 꽤 시고 맵습니다. 위가 예민하면 물 150~200ml에 타서 식사 뒤에 드세요.</p>
+              </div>
+              <div class="faq-item">
+                <h3><button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-answer-2">파우치 안에 침전물이 보이거나 색상이 조금 다른데 괜찮나요?</button></h3>
+                <p class="faq-answer" id="faq-answer-2" hidden>괜찮습니다. 유화제와 색소를 넣지 않아 과육 섬유질이 가라앉고, 수확 시기에 따라 색도 조금씩 다릅니다. 흔들어서 드세요.</p>
+              </div>
+              <div class="faq-item">
+                <h3><button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-answer-3">보관은 반드시 냉장고에 해야 하나요?</button></h3>
+                <p class="faq-answer" id="faq-answer-3" hidden>네, 받으신 뒤 바로 냉장고에 넣어 주세요. 열을 가하지 않은 NFC 착즙액이라 한 포씩 밀봉해 0~10°C로 냉장 보관해야 신선한 맛이 유지됩니다. 외출할 때는 마실 만큼만 챙기고, 뜯은 뒤에는 바로 드세요.</p>
+              </div>
+              <div class="faq-item">
+                <h3><button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-answer-4">하루에 몇 포까지 마시면 좋나요?</button></h3>
+                <p class="faq-answer" id="faq-answer-4" hidden>일반 과·채주스라서 정해진 양은 없습니다. 하루 1~2포를 나눠 드시길 권합니다.</p>
+              </div>
+            </div>
+
+            <div class="delivery-box">
+              <h3>배송과 교환, 반품</h3>
+              <ul>
+                <li>평일 오후 2시 이전 주문은 당일 출고하며, 아이스팩과 함께 냉장 포장해 보내 드립니다.</li>
+                <li>배송비는 3,000원이며, 상품금액 30,000원 이상이면 무료입니다.</li>
+                <li>교환·반품은 상품을 받은 날부터 7일 이내에 신청할 수 있습니다.</li>
+                <li>식품 특성상 개봉했거나 보관 부주의로 변질된 상품은 교환·반품이 어렵습니다.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <!-- // 탭 1 끝 -->
+
+    <!-- ##################################################
+         [탭 2] 한 장 BI 브랜드 가이드
+         ################################################## -->
+    <div class="panel guide-panel" id="panel-bi" role="tabpanel" aria-labelledby="tab-bi" hidden>
+      <div class="container">
+
+        <!-- 2-1. 브랜드 개요 -->
+        <section class="guide-overview" aria-labelledby="bi-title">
+          <h2 class="guide-title" id="bi-title">모닝프레스 브랜드 가이드</h2>
+          <div class="overview-text">
+            <p>모닝프레스는 레몬을 씻고 생강을 손질하는 아침의 번거로움을 한 포로 줄이려는 가상 웰니스 식음료 브랜드입니다.</p>
+            <p>원물이 먼저 보이도록 장식을 줄였습니다. 레몬의 버터 옐로우를 넓게 쓰고, 잎의 짙은 초록은 버튼과 강조에만 씁니다.</p>
+          </div>
+        </section>
+        <div class="brand-board">
+          <img src="images/product-hero-1.jpg" alt="버터 옐로우색 모닝프레스 상자와 스틱, 레몬과 생강" width="1400" height="1400" loading="lazy">
+          <dl class="line-list">
+            <div><dt>원액만</dt><dd>물과 설탕을 넣지 않고 짠 그대로 담습니다.</dd></div>
+            <div><dt>65 대 35</dt><dd>레몬과 생강의 배합비입니다.</dd></div>
+            <div><dt>3초</dt><dd>뜯고, 따르고, 마시는 데 걸리는 시간입니다.</dd></div>
+          </dl>
+        </div>
+
+        <!-- 2-2. 워드마크 로고 -->
+        <section class="guide-section" aria-labelledby="logo-title">
+          <h3 class="guide-heading" id="logo-title">로고</h3>
+          <p class="guide-text">Josefin Sans 700, 자간 0.08em. 배경은 아래 세 가지만 사용합니다.</p>
+          <p class="guide-text">웹 헤더는 가로형 워드마크, 패키지는 2단 락업과 원물 아이콘 조합을 적용합니다.</p>
+          <ul class="logo-grid">
+            <li><div class="logo-box logo-light"><span class="wordmark">MORNING PRESS</span></div><p>흰 배경에 그린 로고</p></li>
+            <li><div class="logo-box logo-green"><span class="wordmark">MORNING PRESS</span></div><p>그린 배경에 흰 로고</p></li>
+            <li><div class="logo-box logo-butter"><span class="wordmark">MORNING PRESS</span></div><p>버터 옐로우 배경에 차콜 로고</p></li>
+          </ul>
+          <div class="clear-space">
+            <div class="clear-space-box"><span class="wordmark">MORNING PRESS</span></div>
+            <div>
+              <h4>최소 여백</h4>
+              <p>로고 네 방향에 대문자 M의 높이(1M)만큼 여백을 둡니다. 점선 안에는 다른 글자나 그림을 넣지 않습니다.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2-3. 색상 -->
+        <section class="guide-section" aria-labelledby="color-title">
+          <h3 class="guide-heading" id="color-title">색상과 명도 대비</h3>
+          <p class="guide-text">색을 누르면 HEX 값이 복사됩니다. 본문 글자의 WCAG AA 기준은 4.5:1, AAA 기준은 7:1입니다.</p>
+          <ul class="color-grid">
+            <li class="color-card color-card-large">
+              <button type="button" class="swatch swatch-butter" data-hex="#F4D35E" aria-label="Zest Butter 색상값 #F4D35E 복사"><span class="swatch-text">#F4D35E 복사</span></button>
+              <h4>Zest Butter <span>주색</span></h4>
+              <p>배경 전용. 글자는 차콜(#1F2421)만 올립니다.</p>
+              <p class="contrast">차콜 글자 10.7:1 (AAA)</p>
+            </li>
+            <li class="color-card color-card-large">
+              <button type="button" class="swatch swatch-green" data-hex="#245220" aria-label="Botanical Green 색상값 #245220 복사"><span class="swatch-text">#245220 복사</span></button>
+              <h4>Botanical Green <span>버튼</span></h4>
+              <p>메인 버튼과 강조 뱃지 배경. 글자는 화이트를 올립니다.</p>
+              <p class="contrast">흰 글자 9.1:1 (AAA)</p>
+            </li>
+            <li class="color-card">
+              <button type="button" class="swatch swatch-sage" data-hex="#EBF2EA" aria-label="Soft Sage 색상값 #EBF2EA 복사"><span class="swatch-text">#EBF2EA 복사</span></button>
+              <h4>Soft Sage <span>보조 배경</span></h4>
+              <p>포인트 박스, 표 머리글 배경</p>
+            </li>
+            <li class="color-card">
+              <button type="button" class="swatch swatch-ivory" data-hex="#FAF8F2" aria-label="Warm Ivory 색상값 #FAF8F2 복사"><span class="swatch-text">#FAF8F2 복사</span></button>
+              <h4>Warm Ivory <span>보조 배경</span></h4>
+              <p>상세페이지 섹션 교차 배경</p>
+            </li>
+            <li class="color-card">
+              <button type="button" class="swatch swatch-ink" data-hex="#1F2421" aria-label="Charcoal Ink 색상값 #1F2421 복사"><span class="swatch-text">#1F2421 복사</span></button>
+              <h4>Charcoal Ink <span>글자</span></h4>
+              <p>제목과 본문 글자</p>
+            </li>
+            <li class="color-card">
+              <button type="button" class="swatch swatch-muted" data-hex="#4E5652" aria-label="Muted Slate 색상값 #4E5652 복사"><span class="swatch-text">#4E5652 복사</span></button>
+              <h4>Muted Slate <span>글자</span></h4>
+              <p>보조 설명. 아이보리 위 7.1:1</p>
+            </li>
+          </ul>
+          <p class="sr-only" id="copy-status" role="status"></p>
+        </section>
+
+        <!-- 2-4. 글자 크기 일람표 -->
+        <section class="guide-section" aria-labelledby="type-title">
+          <h3 class="guide-heading" id="type-title">글자 크기</h3>
+          <p class="guide-text">본문과 숫자는 작은 화면에서도 획이 또렷한 Pretendard를 씁니다. 영문 로고에만 패키지 글자와 모양이 가까운 Josefin Sans를 씁니다.</p>
+          <div class="table-scroll" tabindex="0" role="region" aria-label="글자 크기 표">
+            <table class="type-table">
+              <caption class="sr-only">글자 단계별 견본과 크기, 굵기, 행간</caption>
+              <thead>
+                <tr><th scope="col">단계</th><th scope="col">견본</th><th scope="col">크기 (PC / 모바일)</th><th scope="col">굵기</th><th scope="col">행간</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Display</th><td class="type-display">브랜드 가이드</td><td>44 / 30px</td><td>700</td><td>1.3</td></tr>
+                <tr><th scope="row">H1</th><td class="type-h1">레몬진저 데일리 샷</td><td>28 / 23px</td><td>700</td><td>1.3</td></tr>
+                <tr><th scope="row">H2</th><td class="type-h2">레몬 65, 생강 35</td><td>34 / 25px</td><td>700</td><td>1.3</td></tr>
+                <tr><th scope="row">Body</th><td class="type-body">유기농 원물을 열 없이 눌러 짰습니다.</td><td>17 / 16px</td><td>400</td><td>1.65</td></tr>
+                <tr><th scope="row">Table &amp; Caption</th><td class="type-caption">1포(20g)당 8kcal</td><td>15 / 14px</td><td>500</td><td>1.65</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 2-5. 공통 부품 견본 -->
+        <section class="guide-section" aria-labelledby="component-title">
+          <h3 class="guide-heading" id="component-title">화면 부품</h3>
+          <p class="guide-text">상세페이지와 광고 소재에 함께 쓰는 부품입니다.</p>
+          <div class="component-grid">
+            <div class="component">
+              <h4>태그</h4>
+              <ul class="tag-list">
+                <li class="tag">NFC 착즙</li>
+                <li class="tag tag-butter">설탕 무첨가</li>
+                <li class="tag tag-green">무료배송</li>
+              </ul>
+            </div>
+            <div class="component">
+              <h4>비율 막대</h4>
+              <div class="ratio-bar ratio-bar-small">
+                <p class="ratio-lemon"><strong>65%</strong><span>레몬</span></p>
+                <p class="ratio-ginger"><strong>35%</strong><span>생강</span></p>
+              </div>
+            </div>
+            <div class="component">
+              <h4>옵션 선택 카드</h4>
+              <div class="option-demo" aria-hidden="true">
+                <div class="option-card"><span class="radio-demo"></span><span class="option-text"><span class="option-name">기본</span></span><span class="option-price">19,800원</span></div>
+                <div class="option-card is-selected"><span class="radio-demo"></span><span class="option-text"><span class="option-name">선택됨</span></span><span class="option-price">36,000원</span></div>
+              </div>
+            </div>
+            <div class="component">
+              <h4>버튼 상태</h4>
+              <ul class="button-states">
+                <li><span class="button button-green">구매하기</span><small>기본</small></li>
+                <li><span class="button button-green is-hover">구매하기</span><small>마우스를 올렸을 때</small></li>
+                <li><span class="button button-green is-focus">구매하기</span><small>키보드 선택</small></li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+    <!-- // 탭 2 끝 -->
+
+    <!-- ##################################################
+         [탭 3] SNS 광고 소재 4종
+         ################################################## -->
+    <div class="panel ads-panel" id="panel-ads" role="tabpanel" aria-labelledby="tab-ads" hidden>
+      <div class="container">
+        <header class="ads-intro">
+          <h2 class="guide-title">SNS 광고 소재</h2>
+          <p class="guide-text">같은 상품을 네 가지 비율에 맞춰 다시 배치했습니다.</p>
+        </header>
+
+        <div class="ads-grid">
+          <div class="ads-column">
+
+            <!-- 소재 1. 정방형 1:1 -->
+            <article class="ad-card">
+              <div class="ad-canvas ad-square">
+                <img src="images/ad-bg-1x1.jpg" alt="햇살이 드는 테이블 위 모닝프레스 상자와 스틱 세 개, 레몬과 생강" width="1200" height="1200" loading="lazy">
+                <div class="ad-copy">
+                  <p class="ad-headline">아침 3초,<br>통째로 짜낸 레몬진저 한 포</p>
+                  <p class="ad-sub">물과 설탕을 넣지 않은 유기농 NFC 착즙</p>
+                  <p class="ad-spec">스페인산 레몬 65% + 국내산 생강 35%</p>
+                </div>
+              </div>
+              <div class="ad-info">
+                <h3>소재 1. 인스타그램 피드 정방형</h3>
+                <dl>
+                  <div><dt>매체 규격</dt><dd>1:1 (1080 × 1080px)</dd></div>
+                  <div><dt>타깃 소구점</dt><dd>아침에 건강 음료를 챙기고 싶지만 시간이 없는 직장인</dd></div>
+                  <div><dt>레이아웃 의도</dt><dd>피드에서 작게 보여도 상자가 읽히도록 상품을 가운데 크게 두고, 벽이 비는 위쪽에 문구를 넣었습니다.</dd></div>
+                </dl>
+              </div>
+            </article>
+
+            <!-- 소재 2. 세로형 4:5 -->
+            <article class="ad-card">
+              <div class="ad-canvas ad-portrait">
+                <img src="images/ad-bg-4x5.jpg" alt="얼음을 채운 유리잔의 레몬진저 스파클링과 앞에 놓인 스틱 한 포" width="1200" height="1500" loading="lazy">
+                <div class="ad-copy">
+                  <p class="ad-sub">오후 2시, 단 음료 대신</p>
+                  <p class="ad-headline">탄산수에 한 포,<br>얼음까지 넣으면 끝</p>
+                  <p class="ad-circle"><strong>1포 8kcal</strong><span>당류 0.5g</span></p>
+                </div>
+              </div>
+              <div class="ad-info">
+                <h3>소재 2. 메타·인스타 피드 세로형</h3>
+                <dl>
+                  <div><dt>매체 규격</dt><dd>4:5 (1080 × 1350px)</dd></div>
+                  <div><dt>타깃 소구점</dt><dd>오후에 단 음료 대신 가벼운 음료를 찾는 사람</dd></div>
+                  <div><dt>레이아웃 의도</dt><dd>잔이 주인공이라 문구는 빈 벽에만 두었습니다. 많이 찾는 열량과 당류는 원 안에 따로 뺐습니다.</dd></div>
+                </dl>
+              </div>
+            </article>
+          </div>
+
+          <div class="ads-column">
+
+            <!-- 소재 3. 스토리 9:16 + 안전영역 가이드 -->
+            <article class="ad-card">
+              <label class="safe-zone-switch">
+                <input type="checkbox" id="safe-zone-toggle">
+                스토리 UI 가림 영역(Safe Zone) 보기
+              </label>
+              <div class="ad-canvas ad-story">
+                <img src="images/ad-bg-9x16.jpg" alt="밝은 주방에서 손으로 모닝프레스 스틱 한 포를 들고 있는 모습" width="1200" height="2133" loading="lazy">
+                <div class="ad-copy">
+                  <p class="ad-headline">레몬 씻고 착즙기 설거지?<br>이제 스틱 한 포로 끝</p>
+                  <p class="ad-sub">정제수도 설탕도 없이, 가위 없이 뜯어서 바로</p>
+                  <p class="ad-pill">2주 체험팩 구성 보기</p>
+                </div>
+                <div class="safe-zone-guide" id="safe-zone-guide" aria-hidden="true" hidden>
+                  <span class="safe-top">상단 14% 프로필 영역</span>
+                  <span class="safe-bottom">하단 20% 답장, 링크 영역</span>
+                </div>
+              </div>
+              <div class="ad-info">
+                <h3>소재 3. 인스타 스토리·릴스 풀스크린</h3>
+                <dl>
+                  <div><dt>매체 규격</dt><dd>9:16 (1080 × 1920px)</dd></div>
+                  <div><dt>타깃 소구점</dt><dd>직접 착즙해 봤지만 손질과 설거지가 번거로웠던 사람</dd></div>
+                  <div><dt>레이아웃 의도</dt><dd>위는 사진, 아래는 색 면으로 나눴습니다. 스토리에서 가려지는 위 14%와 아래 20%에는 문구를 넣지 않았습니다.</dd></div>
+                </dl>
+              </div>
+            </article>
+
+            <!-- 소재 4. 와이드 1.91:1 -->
+            <article class="ad-card">
+              <div class="ad-canvas ad-wide">
+                <img src="images/ad-bg-wide.jpg" alt="아이보리 배경 오른쪽에 놓인 모닝프레스 상자 두 개와 스틱 세 개, 레몬과 생강" width="1600" height="838" loading="lazy">
+                <div class="ad-copy">
+                  <p class="ad-headline">4주 루틴 2박스 세트<br>25% OFF + 무료배송</p>
+                  <p class="ad-sub">유기농 레몬과 생강 100% 데일리 샷</p>
+                  <p class="ad-pill">세트 혜택 확인하기</p>
+                </div>
+              </div>
+              <div class="ad-info">
+                <h3>소재 4. 링크 광고·자사몰 기획전 와이드 배너</h3>
+                <dl>
+                  <div><dt>매체 규격</dt><dd>1.91:1 (1200 × 628px)</dd></div>
+                  <div><dt>타깃 소구점</dt><dd>체험 후 할인된 세트를 고민하는 재구매 고객</dd></div>
+                  <div><dt>레이아웃 의도</dt><dd>혜택을 먼저 읽도록 왼쪽에 문구를, 오른쪽에 2박스를 두었습니다.</dd></div>
+                </dl>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- // 탭 3 끝 -->
+  </main>
+
+  <!--
+       [공통] 푸터 (세 탭 모두에서 보임)
+       -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="wordmark">MORNING PRESS</p>
+      <p>모닝프레스는 포트폴리오를 위해 만든 가상 브랜드입니다. 상품, 가격, 영양정보는 예시이며 실제로 판매하지 않습니다.</p>
+      <dl class="credit-list">
+        <div><dt>AI 활용</dt><dd>기획·문구 초안과 원천 이미지 생성: Gemini / HTML·CSS·JavaScript 초안: Claude Code</dd></div>
+        <div><dt>직접 작업</dt><dd>사진 색감·디테일 리터칭, 광고 타이포·반응형 CSS 폴리싱, 접근성·시맨틱 검수 및 배포</dd></div>
+      </dl>
+    </div>
+  </footer>
+
+  <!-- 모바일 하단 고정 구매 바 (768px 이하, 탭 1에서만 보임) -->
+  <div class="mobile-sticky-cta" id="mobile-cta">
+    <p><span>총 결제예정금액</span><strong id="mobile-total">36,000원</strong></p>
+    <a class="button button-line" href="#purchase-options">구매 옵션으로 이동</a>
+    <button type="button" class="button button-green js-buy-now">바로 구매</button>
+  </div>
+
+  <!-- 토스트: 잠깐 나타나는 알림 -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- 주문 확인 팝업 -->
+  <dialog class="order-modal" id="order-modal" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <h2 id="modal-title">주문 내용을 확인해 주세요</h2>
+      <dl>
+        <div><dt>선택 구성</dt><dd id="modal-option"></dd></div>
+        <div><dt>수량</dt><dd id="modal-qty"></dd></div>
+        <div><dt>상품금액</dt><dd id="modal-product"></dd></div>
+        <div><dt>배송비</dt><dd id="modal-shipping"></dd></div>
+        <div class="modal-total"><dt>총 결제예정금액</dt><dd id="modal-total"></dd></div>
+      </dl>
+      <p class="modal-note">포트폴리오용 가상 쇼핑몰이라 실제 결제는 진행되지 않습니다.</p>
+      <button type="button" class="button button-green" id="modal-close">확인하고 닫기</button>
+    </div>
+  </dialog>
+</body>
+</html>
